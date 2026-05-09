@@ -130,7 +130,7 @@ class Dog extends Animal{
         public static void main(String[] args) {
             Animal dog=new Dog();
             Dog d=(Dog)dog;
-            d.sound();
+
         }
     }
 
